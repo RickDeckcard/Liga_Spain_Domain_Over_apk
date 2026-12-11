@@ -1,0 +1,23 @@
+PROYECTO ANDROID: Liga_Spain_Domain_Over (v2.0)
+================================================
+Listo para sobrescribir directamente sobre la carpeta Liga_Spain_Domain_Over anterior.
+(Borra antes app/src/main/res/layout/item_domain.xml si queda de la versión anterior.)
+
+NOVEDADES v2.0
+- Pantalla principal limpia: primero los dominios analizados, cada uno con un círculo
+  de disponibilidad (verde = % de comprobaciones OK, rojo = % de fallos; 100% = todo verde).
+- Tres botones con pictogramas: Ajustes · Comprobaciones · Dominios (añadir/editar/borrar).
+- Carrusel automático de patrocinados (cambia cada 4,5 s, con etiqueta PATROCINADO).
+- Registro local de caídas con fecha y hora (CAÍDA, SIGUE CAÍDO, RECUPERADO con duración,
+  SIN INTERNET). Se ve en "Comprobaciones" y se descarga como CSV (abre en Excel).
+- Motivo del fallo en el registro: DNS no resuelve, timeout, error SSL, HTTP 5xx...
+- Los datos de la v1.3 (dominios, intervalo, días) se conservan.
+
+ARCHIVOS
+- MainActivity.kt ........ panel principal + carrusel
+- SettingsActivity.kt .... intervalo, días, reiniciar porcentajes
+- ChecksActivity.kt ...... comprobar ahora + registro de caídas (descargar/borrar)
+- DomainsActivity.kt ..... añadir, editar y borrar dominios
+- DomainCheckWorker.kt ... comprobación en segundo plano, estadísticas y registro
+- DomainStore.kt / LogStore.kt / MonitorScheduler.kt / UptimeRingView.kt / Sponsors.kt
+- Para cambiar los patrocinados: edita la lista en Sponsors.kt
