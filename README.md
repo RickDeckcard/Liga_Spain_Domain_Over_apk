@@ -15,7 +15,7 @@ Los bloqueos de LaLiga suelen afectar a IPs compartidas de Cloudflare y otros pr
 <!-- Sustituye estas rutas por tus capturas reales -->
 | Panel principal | Comprobaciones | Dominios |
 |:---:|:---:|:---:|
-| ![Panel](docs/panel.png) | ![Comprobaciones](docs/comprobaciones.png) | ![Dominios](docs/dominios.png) |
+| ![Panel](panel.png) | ![Comprobaciones](comprobaciones.png) | ![Dominios](dominios.png) |
 
 ---
 
